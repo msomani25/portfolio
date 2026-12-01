@@ -211,7 +211,12 @@ export default function Home() {
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
-        <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+        <a
+          href="/resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{ ...button, padding: "6px 16px" }}
+        >
           Resume ↗
         </a>
       </nav>
@@ -264,7 +269,10 @@ export default function Home() {
 
           <div style={links}>
             <a href="#demos" style={button}>
-              Explore My Demos
+              Watch My Demos
+            </a>
+            <a href="#contact" style={outlineButton}>
+              Get in Touch
             </a>
           </div>
         </div>
@@ -538,21 +546,12 @@ export default function Home() {
           marginTop: "20px",
         }}
       >
-        <p style={eyebrow}>GET IN TOUCH</p>
-        <h2 style={heading}>Let&apos;s Connect</h2>
+        <h2 style={heading}>Get in Touch</h2>
 
-        <p>Open to Solution Engineering opportunities.</p>
-
-        <div
-          style={{
-            display: "grid",
-            gap: "6px",
-            marginTop: "20px",
-            overflowWrap: "anywhere",
-          }}
-        >
-          <p>Seattle, Washington</p>
-        </div>
+        <p>
+          Open to Solutions Engineer (SE) and Forward Deployed
+          Engineer (FDE) opportunities.
+        </p>
 
         <div style={{ ...links, justifyContent: "center" }}>
           <a href="mailto:mansisomani25@gmail.com" style={button}>
