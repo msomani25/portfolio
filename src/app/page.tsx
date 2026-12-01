@@ -144,14 +144,6 @@ export default function Home() {
     scrollMarginTop: "100px",
   };
 
-  const eyebrow = {
-    color: colors.green,
-    fontSize: "12px",
-    letterSpacing: "2px",
-    fontWeight: 600,
-    marginBottom: "10px",
-  };
-
   const heading = {
     fontSize: "clamp(26px, 4vw, 34px)",
     marginBottom: "24px",
@@ -233,8 +225,6 @@ export default function Home() {
         }}
       >
         <div style={{ flex: "1 1 320px", minWidth: 0 }}>
-          <p style={eyebrow}>BRIDGING BUSINESS AND TECHNOLOGY</p>
-
           <h1
             style={{
               fontSize: "clamp(40px, 6vw, 64px)",
@@ -327,8 +317,7 @@ export default function Home() {
       </div>
 
       <section id="demos" style={section}>
-        <p style={eyebrow}>SOLUTION DEMOS</p>
-        <h2 style={heading}>From Business Challenge to Solution</h2>
+        <h2 style={heading}>Solution Demos</h2>
 
         <div style={card}>
           <h3 style={{ fontSize: "24px", marginBottom: "8px" }}>
@@ -416,14 +405,13 @@ export default function Home() {
             rel="noopener noreferrer"
             style={{ ...outlineButton, marginTop: "24px" }}
           >
-            Open Full Demo ↗
+            Watch on Loom ↗
           </a>
         </div>
       </section>
 
       <section id="experience" style={section}>
-        <p style={eyebrow}>PROFESSIONAL EXPERIENCE</p>
-        <h2 style={heading}>Experience & Impact</h2>
+        <h2 style={heading}>Professional Experience</h2>
 
         <div style={{ display: "grid", gap: "16px" }}>
           {experiences.map((experience) => (
@@ -466,8 +454,7 @@ export default function Home() {
       </section>
 
       <section id="skills" style={section}>
-        <p style={eyebrow}>SKILLS</p>
-        <h2 style={heading}>Technical Toolkit</h2>
+        <h2 style={heading}>Technical Skills</h2>
 
         <div style={grid}>
           {skills.map((group) => (
@@ -493,8 +480,7 @@ export default function Home() {
       </section>
 
       <section id="education" style={section}>
-        <p style={eyebrow}>EDUCATION & ACHIEVEMENTS</p>
-        <h2 style={heading}>Academic Background</h2>
+        <h2 style={heading}>Education & Achievements</h2>
 
         <div style={grid}>
           <div style={card}>
