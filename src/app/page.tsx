@@ -266,20 +266,6 @@ export default function Home() {
             <a href="#demos" style={button}>
               Explore My Demos
             </a>
-            <a
-              href="/resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={outlineButton}
-            >
-              View Resume ↗
-            </a>
-            <a
-              href="mailto:mansisomani25@gmail.com"
-              style={outlineButton}
-            >
-              Email Me
-            </a>
           </div>
         </div>
 
@@ -565,9 +551,6 @@ export default function Home() {
             overflowWrap: "anywhere",
           }}
         >
-          <a href="mailto:mansisomani25@gmail.com">
-            mansisomani25@gmail.com
-          </a>
           <p>Seattle, Washington</p>
         </div>
 
@@ -576,25 +559,6 @@ export default function Home() {
             Email Me
           </a>
 
-          <a
-            href="/resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={outlineButton}
-          >
-            View Resume ↗
-          </a>
-
-          <a
-            href="/resume.pdf"
-            download="MansiSomani_Resume.pdf"
-            style={outlineButton}
-          >
-            Download Resume ↓
-          </a>
-        </div>
-
-        <div style={{ ...links, justifyContent: "center" }}>
           <a
             href="https://www.linkedin.com/in/mansisomani/"
             target="_blank"
