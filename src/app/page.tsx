@@ -197,12 +197,12 @@ export default function Home() {
           borderBottom: `1px solid ${colors.border}`,
         }}
       >
-        <a href="#about">About</a>
-        <a href="#demos">Demos</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
+        <a href="#about" style={{ color: colors.green }}>About</a>
+        <a href="#demos" style={{ color: colors.green }}>Demos</a>
+        <a href="#experience" style={{ color: colors.green }}>Experience</a>
+        <a href="#skills" style={{ color: colors.green }}>Skills</a>
+        <a href="#education" style={{ color: colors.green }}>Education</a>
+        <a href="#contact" style={{ color: colors.green }}>Contact</a>
         <a
           href="/resume.pdf"
           target="_blank"
